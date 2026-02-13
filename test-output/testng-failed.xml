@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite parallel="none" name="Failed suite [Suite]">
+  <listeners>
+    <listener class-name="org.SauceDemo.ListenerClass"/>
+  </listeners>
+  <test parallel="none" name="Test(failed)" preserve-order="true">
+    <classes>
+      <class name="org.SauceDemo.Autorerun">
+        <methods>
+          <include name="Functionalitycheck"/>
+          <include name="tearDown1"/>
+          <include name="addProductToCart"/>
+          <include name="tearDown"/>
+        </methods>
+      </class> <!-- org.SauceDemo.Autorerun -->
+    </classes>
+  </test> <!-- Test(failed) -->
+</suite> <!-- Failed suite [Suite] -->
